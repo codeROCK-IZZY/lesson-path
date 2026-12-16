@@ -45,7 +45,7 @@ jobs:
       - run: vendor/bin/phpunit
 
   integration:
-    name: WordPress ${{ matrix.label }}: end to end, answer leakage, certificates, concurrency
+    name: "WordPress ${{ matrix.label }}: end to end, answer leakage, certificates, concurrency"
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
