@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lesson-path/outline",
+	"title": "Course outline",
+	"category": "widgets",
+	"icon": "list-view",
+	"description": "Lessons with the learner's progress, opening dates and an enrol button.",
+	"textdomain": "lesson-path",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

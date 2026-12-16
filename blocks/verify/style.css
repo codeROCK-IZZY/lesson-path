@@ -1,0 +1,15 @@
+.lp-quiz fieldset { border: 1px solid currentColor; border-radius: 6px; padding: 1rem 1.25rem; margin: 0 0 1rem; }
+.lp-quiz legend { font-weight: 600; padding: 0 0.3rem; }
+.lp-quiz label { display: block; padding: 0.25rem 0; }
+.lp-quiz fieldset.lp-wrong { border-color: #b42318; }
+.lp-message { margin-top: 0.75rem; font-weight: 600; }
+.lp-message[data-state="pass"] { color: #067647; }
+.lp-message[data-state="fail"] { color: #b42318; }
+.lp-outline ol { padding-left: 1.2rem; }
+.lp-outline li { padding: 0.35rem 0; }
+.lp-progress { height: 0.6rem; border-radius: 999px; background: #e4e7ec; overflow: hidden; margin: 0.5rem 0 1rem; }
+.lp-progress > span { display: block; height: 100%; background: #155eef; }
+.lp-state { font-size: 0.9em; opacity: 0.85; }
+.lp-locked { padding: 1rem; border-left: 4px solid #155eef; background: #eff4ff; }
+.lp-cert { padding: 1rem 1.25rem; border: 1px solid #067647; border-radius: 6px; }
+.lp-verify input { width: 17rem; font-family: ui-monospace, monospace; }

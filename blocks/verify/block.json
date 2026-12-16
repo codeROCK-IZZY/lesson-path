@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lesson-path/verify",
+	"title": "Certificate check",
+	"category": "widgets",
+	"icon": "awards",
+	"description": "Lets anyone check a certificate code.",
+	"textdomain": "lesson-path",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

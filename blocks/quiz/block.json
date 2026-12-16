@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lesson-path/quiz",
+	"title": "Lesson quiz",
+	"category": "widgets",
+	"icon": "forms",
+	"description": "The lesson's quiz. Graded on the server; answers never reach the browser.",
+	"textdomain": "lesson-path",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

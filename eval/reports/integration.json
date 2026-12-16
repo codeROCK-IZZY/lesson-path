@@ -1,0 +1,7 @@
+{"wp": "7.1.4",
+ "answers_recoverable": {"lesson_path": 0, "naive": 2, "quizzes": 2, "leaked_answers_pass": true},
+ "simultaneous_final_submissions": 40,
+ "certificates_issued": {"lesson_path": 1, "check_then_insert": 17},
+ "random_code_guesses": {"tried": 300, "matched": 0},
+ "naive_sequential_ids_revealed": 17,
+ "tampered_row_accepted": {"lesson_path": false, "naive": true}}

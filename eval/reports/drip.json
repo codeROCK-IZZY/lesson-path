@@ -1,0 +1,16 @@
+{
+    "calendar (Lesson Path)": {
+        "cases": 10000,
+        "exact": 10000,
+        "wrong_day": 0,
+        "off_by_dst_hour": 0,
+        "max_error_h": 0
+    },
+    "enrolled_at + N x 86400": {
+        "cases": 10000,
+        "exact": 0,
+        "wrong_day": 9,
+        "off_by_dst_hour": 301,
+        "max_error_h": 24.24222222222222
+    }
+}
